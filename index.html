@@ -8,34 +8,28 @@
     <link rel="stylesheet" href="./styles/reset.css" />
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
-  <body>
+  <body class="flex">
     <header id="flex">
       <h1>Dylan Mogan</h1>
-      <h1></h1>
+      <nav class="flex">
+        <a id="home" class="active-menu" href="./index.html"> HOME </a>
+        <a id="projects" href="./index.html"> PROJECTS </a>
+        <a id="resume" href="./index.html"> RESUME </a>
+        <a id="contact" href="./index.html"> CONTACT </a>
+      </nav>
     </header>
-    <nav>
-      <a id="home" class="active-menu" href="./index.html">HOME</a>
-      <span id="projects">projects</span>
-      <span id="resume">resume</span>
-      <span id="contact">contact</span>
-    </nav>
 
     <main></main>
 
-    <footer>
-      <div id="info">
-        <span id="work-email"
-          >Work email:
-          <a href="mailto:DylanMogan.Work@gmail.com"
-            >DylanMogan.Work@gmail.com</a
-          ></span
-        >
-        <span id="school-email"
-          >School email:
-          <a href="mailto:Thomas.Mogan@edu.sait.ca"
-            >Thomas.Mogan@edu.sait.ca</a
-          ></span
-        >
+    <footer class="flex">
+      <div class="flex">
+        <p>Work email:</p>
+        <a href="mailto:DylanMogan.Work@gmail.com">DylanMogan.Work@gmail.com</a>
+      </div>
+
+      <div class="flex">
+        <p>School email:</p>
+        <a href="mailto:Thomas.Mogan@edu.sait.ca">Thomas.Mogan@edu.sait.ca</a>
       </div>
     </footer>
   </body>

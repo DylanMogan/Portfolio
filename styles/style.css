@@ -1,11 +1,74 @@
+body {
+  background-color: #1d1a1f;
+  color: #e6c4e6;
+  flex-direction: column;
+}
+a {
+  text-decoration: none;
+  color: #e6c4e6;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.flex {
+  display: flex;
+}
 nav {
-  background-color: black;
-  border: black solid 5px;
+  margin-top: 15px;
+  width: 350px;
+
+  background-color: #e6c4e6;
+  color: #1d1a1f;
+  border: #e6c4e6 solid 5px;
+  border-radius: 20px;
+  justify-content: space-between;
+}
+nav a {
+  text-align: center;
+  background-color: #e6c4e6;
+  color: #1d1a1f;
+  border: #e6c4e6 solid 10px;
   border-radius: 20px;
 }
+nav a:hover {
+  border-color: gray;
+  background-color: gray;
+}
 .active-menu {
-  background-color: aliceblue;
-  color: black;
-  border: white solid 5px;
+  background-color: #1d1a1f;
+  color: #e6c4e6;
+  border-color: #1d1a1f;
   border-radius: 20px;
+}
+
+header h1 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 75px;
+}
+
+header {
+  padding: 25px;
+  background-color: #1a0925;
+}
+
+main {
+  flex: 1;
+  margin-bottom: 50px;
+}
+
+footer {
+  padding: 25px;
+  background-color: #1a0925;
+  flex-direction: column;
+}
+footer div {
+  width: 400px;
+}
+footer p {
+  width: 100px;
+  text-align: right;
+}
+footer a {
+  margin-left: 25px;
 }
