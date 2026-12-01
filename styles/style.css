@@ -1,0 +1,11 @@
+nav {
+  background-color: black;
+  border: black solid 5px;
+  border-radius: 20px;
+}
+.active-menu {
+  background-color: aliceblue;
+  color: black;
+  border: white solid 5px;
+  border-radius: 20px;
+}
